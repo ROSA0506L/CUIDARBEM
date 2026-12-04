@@ -1,0 +1,6 @@
+{
+  "name": "CuidaBem — Gestão de Cuidado e Medicação",
+  "description": "Sistema web e aplicativo móvel sincronizado para acompanhamento de medicações, sinais vitais, estoque de receitas e prontuário diário.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

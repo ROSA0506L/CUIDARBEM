@@ -1,0 +1,308 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CuidaBem Web — Relatório Médico</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="59ea7127dd86d850===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#14532D',
+        'on-success': '#FFFFFF',
+        'warning': '#9A3412',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#0B2545',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#163A66',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#9A3412',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEF3C7',
+        'light-on-secondary-container': '#451A03',
+        'light-tertiary': '#7C2D12',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#B91C1C',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#7F1D1D',
+        'light-background': '#FAFAFA',
+        'light-on-background': '#111111',
+        'light-surface': '#FAFAFA',
+        'light-surface-container-lowest': '#FDFBF7',
+        'light-surface-container-low': '#F5F2EB',
+        'light-surface-container': '#EFECE4',
+        'light-surface-container-high': '#E6E2D8',
+        'light-on-surface': '#111111',
+        'light-on-surface-variant': '#2B2B2B',
+        'light-outline': '#525252',
+        'light-outline-variant': '#B8B2A6',
+        'dark-primary': '#8BD79B',
+        'dark-on-primary': '#003918',
+        'dark-primary-container': '#166534',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB68E',
+        'dark-on-secondary': '#532200',
+        'dark-secondary-container': '#532200',
+        'dark-on-secondary-container': '#FFDBCA',
+        'dark-tertiary': '#FFB2BB',
+        'dark-on-tertiary': '#5C1626',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101410',
+        'dark-on-background': '#E0E4DC',
+        'dark-surface': '#101410',
+        'dark-surface-container-lowest': '#0B0F0B',
+        'dark-surface-container-low': '#181D18',
+        'dark-surface-container': '#1C211C',
+        'dark-surface-container-high': '#272B26',
+        'dark-on-surface': '#E0E4DC',
+        'dark-on-surface-variant': '#BFC9BD',
+        'dark-outline': '#899388',
+        'dark-outline-variant': '#404940',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '20px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif"', 'sans-serif'],
+        'headline': ['"Atkinson Hyperlegible"', 'sans-serif'],
+        'body': ['"Atkinson Hyperlegible"', 'sans-serif'],
+        'label': ['"Atkinson Hyperlegible"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['22px', { lineHeight: '28px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['18px', { lineHeight: '24px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Noto+Serif:wght@700&amp;family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen w-full grid grid-cols-12">
+
+    <!-- Sidebar de Navegação Web (Shell idêntica ao Painel Geral) -->
+    <aside class="col-span-3 min-h-screen bg-light-surface-container-lowest border-r-2 border-light-outline-variant p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xl">
+        <!-- Marca -->
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-12 h-12 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[28px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">health_and_safety</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display text-headline-md text-light-on-surface" data-design-text-token="headline-md">CuidaBem</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Sistema Web</span>
+          </div>
+        </div>
+
+        <!-- Paciente Selecionada -->
+        <div class="rounded-xl bg-light-surface-container-low border-2 border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Paciente Ativa</span>
+          <span class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Dona Helena</span>
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">74 anos · 5 remédios/dia</span>
+        </div>
+
+        <!-- Links de Navegação -->
+        <nav aria-label="Menu principal" class="flex flex-col gap-gutter-xs">
+          <a href="#painel" class="min-h-[56px] px-gutter-md rounded-md text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-gutter-sm font-label text-label-md transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[24px] text-light-on-surface-variant" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-md">Painel Geral</span>
+          </a>
+          <a href="#receitas" class="min-h-[56px] px-gutter-md rounded-md text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-gutter-sm font-label text-label-md transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[24px] text-light-on-surface-variant" aria-hidden="true">medication</span>
+            <span data-design-text-token="label-md">Receitas e Estoque</span>
+          </a>
+          <a href="#sinais" class="min-h-[56px] px-gutter-md rounded-md text-light-on-surface hover:bg-light-surface-container-low flex items-center gap-gutter-sm font-label text-label-md transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[24px] text-light-on-surface-variant" aria-hidden="true">monitoring</span>
+            <span data-design-text-token="label-md">Sinais Vitais</span>
+          </a>
+          <a href="#relatorios" class="min-h-[56px] px-gutter-md rounded-md bg-light-primary text-light-on-primary flex items-center gap-gutter-sm font-label text-label-md">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">description</span>
+            <span data-design-text-token="label-md">Relatório Médico</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Status de Sincronização com App Mobile -->
+      <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-[24px] text-light-primary" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">smartphone</span>
+        <div class="flex flex-col">
+          <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">App Idoso Conectado</span>
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Sincronizado às 08h15</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Conteúdo Principal -->
+    <main class="col-span-9 p-section flex flex-col gap-gutter-xl">
+
+      <!-- Cabeçalho da Página -->
+      <header class="flex items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface text-balance">Relatório Médico</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Resumo consolidado dos últimos 30 dias para consulta geriátrica e cardiológica
+          </p>
+        </div>
+
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <!-- COMPONENT: button-secondary -->
+          <button id="btn-exportar-relatorio" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="min-h-[56px] px-gutter-lg py-gutter-sm rounded-md bg-light-surface-container-lowest text-light-on-surface border-2 border-light-outline hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-light-primary/25 transition-colors duration-state-change ease-state-change inline-flex items-center justify-center gap-gutter-sm cursor-pointer">
+            <span class="material-symbols-outlined text-[24px] text-light-primary" aria-hidden="true">picture_as_pdf</span>
+            <span id="label-exportar" class="font-label text-label-md" data-design-text-token="label-md">Exportar PDF</span>
+          </button>
+
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="min-h-[56px] px-gutter-lg py-gutter-sm rounded-md bg-light-primary text-light-on-primary border-2 border-light-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-light-primary/30 transition-colors duration-state-change ease-state-change inline-flex items-center justify-center gap-gutter-sm cursor-pointer">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">add_circle</span>
+            <span class="font-label text-label-md" data-design-text-token="label-md">Novo Medicamento</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Folha Consolidada do Relatório -->
+      <section class="bg-light-surface-container-lowest border-2 border-light-outline-variant rounded-xl p-gutter-xl flex flex-col gap-gutter-lg">
+
+        <!-- Identificação do Relatório -->
+        <div class="flex items-center justify-between gap-gutter-md pb-gutter-md border-b-2 border-light-outline-variant">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Helena Silva · 74 anos
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Período analisado: últimos 30 dias · Responsável: Rafael Silva
+            </p>
+          </div>
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md tabular-nums">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">verified</span>
+            <span>Adesão Geral: 96%</span>
+          </span>
+        </div>
+
+        <!-- Adesão por Medicamento -->
+        <div class="flex flex-col gap-gutter-md">
+          <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+            Adesão por Medicamento Contínuo
+          </h3>
+
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-on-surface">Losartana 50mg</span>
+                <span class="font-body text-body-md text-light-on-surface-variant">Manhã (08h00)</span>
+              </div>
+              <span class="font-mono text-mono-lg tabular-nums text-light-primary">98%</span>
+            </div>
+
+            <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-on-surface">Metformina 850mg</span>
+                <span class="font-body text-body-md text-light-on-surface-variant">Tarde (14h00)</span>
+              </div>
+              <span class="font-mono text-mono-lg tabular-nums text-light-primary">95%</span>
+            </div>
+
+            <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-on-surface">Vitamina D 1000UI</span>
+                <span class="font-body text-body-md text-light-on-surface-variant">Almoço (12h00)</span>
+              </div>
+              <span class="font-mono text-mono-lg tabular-nums text-light-secondary">92%</span>
+            </div>
+
+            <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-on-surface">Sinvastatina 20mg</span>
+                <span class="font-body text-body-md text-light-on-surface-variant">Noite (21h00)</span>
+              </div>
+              <span class="font-mono text-mono-lg tabular-nums text-light-primary">98%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Síntese Clínica -->
+        <div class="grid grid-cols-2 gap-gutter-md pt-gutter-sm">
+          <div class="rounded-md bg-light-surface border-2 border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Média de Sinais Vitais</span>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Pressão arterial média de <span class="font-mono font-bold tabular-nums text-light-on-surface">122/78 mmHg</span> e glicemia de jejum média de <span class="font-mono font-bold tabular-nums text-light-on-surface">98 mg/dL</span>.
+            </p>
+          </div>
+
+          <div class="rounded-md bg-light-secondary-container border-2 border-light-secondary p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-secondary-container" data-design-text-token="label-md">Observações de Enfermagem</span>
+            <p class="font-body text-body-md text-light-on-secondary-container" data-design-text-token="body-md">
+              Sem episódios de tontura nos últimos 30 dias. Boa aceitação alimentar registrada por Sônia.
+            </p>
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var btnExportar = document.getElementById('btn-exportar-relatorio');
+      var labelExportar = document.getElementById('label-exportar');
+
+      btnExportar.addEventListener('click', function () {
+        labelExportar.textContent = 'PDF pronto!';
+        setTimeout(function () {
+          labelExportar.textContent = 'Exportar PDF';
+        }, 2500);
+      });
+    })();
+  </script>
+
+
+</body></html>

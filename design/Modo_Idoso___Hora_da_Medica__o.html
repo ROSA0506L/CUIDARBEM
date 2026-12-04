@@ -1,0 +1,351 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CuidaBem — Hora da Medicação</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="59ea7127dd86d850===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#14532D',
+        'on-success': '#FFFFFF',
+        'warning': '#9A3412',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#0B2545',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#163A66',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#9A3412',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEF3C7',
+        'light-on-secondary-container': '#451A03',
+        'light-tertiary': '#7C2D12',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#B91C1C',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#7F1D1D',
+        'light-background': '#FAFAFA',
+        'light-on-background': '#111111',
+        'light-surface': '#FAFAFA',
+        'light-surface-container-lowest': '#FDFBF7',
+        'light-surface-container-low': '#F5F2EB',
+        'light-surface-container': '#EFECE4',
+        'light-surface-container-high': '#E6E2D8',
+        'light-on-surface': '#111111',
+        'light-on-surface-variant': '#2B2B2B',
+        'light-outline': '#525252',
+        'light-outline-variant': '#B8B2A6',
+        'dark-primary': '#8BD79B',
+        'dark-on-primary': '#003918',
+        'dark-primary-container': '#166534',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#FFB68E',
+        'dark-on-secondary': '#532200',
+        'dark-secondary-container': '#532200',
+        'dark-on-secondary-container': '#FFDBCA',
+        'dark-tertiary': '#FFB2BB',
+        'dark-on-tertiary': '#5C1626',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101410',
+        'dark-on-background': '#E0E4DC',
+        'dark-surface': '#101410',
+        'dark-surface-container-lowest': '#0B0F0B',
+        'dark-surface-container-low': '#181D18',
+        'dark-surface-container': '#1C211C',
+        'dark-surface-container-high': '#272B26',
+        'dark-on-surface': '#E0E4DC',
+        'dark-on-surface-variant': '#BFC9BD',
+        'dark-outline': '#899388',
+        'dark-outline-variant': '#404940',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '20px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif"', 'sans-serif'],
+        'headline': ['"Atkinson Hyperlegible"', 'sans-serif'],
+        'body': ['"Atkinson Hyperlegible"', 'sans-serif'],
+        'label': ['"Atkinson Hyperlegible"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['22px', { lineHeight: '28px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['18px', { lineHeight: '24px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Noto+Serif:wght@700&amp;family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen w-full max-w-[390px] mx-auto px-page-margin py-gutter-lg flex flex-col justify-between gap-gutter-md">
+
+    <!-- Top Bar: Período do dia + Botão de Ajuda -->
+    <header class="flex items-center justify-between gap-gutter-sm">
+      <!-- COMPONENT: badge-status-warning -->
+      <span data-component-id="badge-status-warning" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-secondary-container text-light-on-secondary-container border-2 border-light-secondary">
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">wb_sunny</span>
+        <span class="font-label text-label-md tabular-nums" data-design-text-token="label-md">Manhã · 08h00</span>
+      </span>
+
+      <!-- COMPONENT: button-destructive -->
+      <button id="btn-ajuda" data-component-id="button-destructive" data-component-type="button" data-component-variant="destructive" type="button" class="min-h-[56px] px-gutter-md py-gutter-sm rounded-md bg-light-error-container text-light-on-error-container border-2 border-light-error hover:bg-light-error hover:text-light-on-error focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-light-error/30 transition-colors duration-state-change ease-state-change inline-flex items-center justify-center gap-gutter-xs cursor-pointer">
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">sos</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Ajuda</span>
+      </button>
+    </header>
+
+    <!-- Estado 1: Alarme Ativo (Padrão) -->
+    <main id="view-alarme" class="flex-1 flex flex-col justify-between gap-gutter-lg">
+
+      <!-- Saudação simples + Indicador de Som Ativo -->
+      <div class="flex flex-col gap-gutter-xs">
+        <p class="font-headline text-headline-md text-light-on-surface-variant" data-design-text-token="headline-md">
+          Bom dia, Dona Helena
+        </p>
+        <div id="sound-banner" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-md bg-light-secondary-container text-light-on-secondary-container border border-light-secondary self-start">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">notifications_active</span>
+          <span id="sound-status" class="font-label text-label-sm" data-design-text-token="label-sm">Emitindo som melódico e voz</span>
+        </div>
+      </div>
+
+      <!-- Card Focal do Medicamento -->
+      <!-- COMPONENT: card-elevated -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border-2 border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="w-full h-48 rounded-md bg-light-surface-container-low border border-light-outline-variant overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAnhjZeyK-VBqkMp9WiFdA5xWhBjiATE-NFn1bJu4EJUYSpdz1WhHhKuiedpggAF-GPbBgWfbwgj7zTErv5BN1Uiy8GOq3ROF1iRdELA1UwcIItr5Y-9Uv0w6Qbm5T_3M6bYWNSfYEG6_qtUWGVxEZzqsBJIKoyQMS7k6QCEbCGCKhNCBqD2vMTh9WgprgbUOTsLGeoThsdunLDBRGEKspq-q8BqzFhGtxkya3pAZNYGIfa2O1XULxa_Ln6TCdJ-lCAmgvg" alt="Caixa de Losartana 50mg ao lado de um comprimido branco pequeno" class="w-full h-full object-cover" data-stitch-original-src="e99492bea1fca299===../../images/losartana_caixa_comprimido.jpg">
+        </div>
+
+        <header class="flex flex-col gap-gutter-xs">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface text-balance">Losartana 50mg</h1>
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty">Tomar 1 comprimido após o café da manhã.</p>
+        </header>
+
+        <!-- Botão de Áudio Falado -->
+        <!-- COMPONENT: button-secondary -->
+        <button id="btn-ouvir" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full min-h-[56px] px-gutter-lg py-gutter-sm rounded-md bg-light-surface-container-lowest text-light-on-surface border-2 border-light-outline hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-light-primary/25 transition-colors duration-state-change ease-state-change inline-flex items-center justify-center gap-gutter-sm cursor-pointer">
+          <span class="material-symbols-outlined text-[28px] text-light-primary" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">volume_up</span>
+          <span id="label-ouvir" class="font-label text-label-md" data-design-text-token="label-md">Ouvir Novamente</span>
+        </button>
+      </article>
+
+      <!-- Botão Principal Único (Metade Inferior) -->
+      <div class="pt-gutter-xs">
+        <!-- COMPONENT: button-primary -->
+        <button id="btn-tomei" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full min-h-[84px] px-gutter-xl py-gutter-lg rounded-md bg-light-primary text-light-on-primary border-2 border-light-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-light-primary/30 active:scale-[0.99] transition-colors duration-state-change ease-state-change inline-flex items-center justify-center gap-gutter-sm cursor-pointer">
+          <span class="material-symbols-outlined text-[32px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">check_circle</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">JÁ TOMEI O REMÉDIO</span>
+        </button>
+      </div>
+    </main>
+
+    <!-- Estado 2: Confirmação + Desfazer (Oculto inicialmente) -->
+    <main id="view-confirmado" class="hidden flex-1 flex flex-col justify-between gap-gutter-lg">
+      <section class="flex-1 bg-light-surface-container-lowest border-2 border-light-primary rounded-xl p-gutter-xl flex flex-col items-center justify-center text-center gap-gutter-lg">
+        <div class="w-24 h-24 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[56px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">check</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h1 class="font-display text-display-lg-mobile text-light-primary text-balance" data-design-text-token="display-lg-mobile">
+            Tudo certo!
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface text-pretty" data-design-text-token="body-lg">
+            Próximo remédio só às <span class="font-mono text-mono-lg tabular-nums font-bold">14h00</span>.
+          </p>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Rafael já recebeu a confirmação.
+          </p>
+        </div>
+      </section>
+
+      <!-- Botão Reversível (Desfazer em até 30 segundos) -->
+      <!-- COMPONENT: button-with-icon -->
+      <button id="btn-desfazer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full min-h-[64px] px-gutter-lg py-gutter-md rounded-md bg-light-secondary-container text-light-on-secondary-container border-2 border-light-secondary hover:opacity-90 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-light-secondary/30 transition-colors duration-state-change ease-state-change inline-flex items-center justify-center gap-gutter-sm cursor-pointer">
+        <span class="material-symbols-outlined text-[28px]" aria-hidden="true">undo</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Desfazer (Toquei sem querer)</span>
+      </button>
+    </main>
+
+    <!-- Estado 3: Ajuda Acionada (Oculto inicialmente) -->
+    <main id="view-ajuda" class="hidden flex-1 flex flex-col justify-between gap-gutter-lg">
+      <section class="flex-1 bg-light-surface-container-lowest border-2 border-light-error rounded-xl p-gutter-xl flex flex-col items-center justify-center text-center gap-gutter-lg">
+        <div class="w-24 h-24 rounded-full bg-light-error-container text-light-on-error-container border-2 border-light-error flex items-center justify-center">
+          <span class="material-symbols-outlined text-[48px]" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">phone_in_talk</span>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <h1 class="font-display text-display-lg-mobile text-light-error text-balance" data-design-text-token="display-lg-mobile">
+            Chamando Rafael
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface text-pretty" data-design-text-token="body-lg">
+            Seu filho foi avisado e vai falar com você agora.
+          </p>
+        </div>
+      </section>
+
+      <button id="btn-voltar-alarme" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full min-h-[64px] px-gutter-lg py-gutter-md rounded-md bg-light-surface-container-lowest text-light-on-surface border-2 border-light-outline hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-light-primary/25 transition-colors duration-state-change ease-state-change inline-flex items-center justify-center gap-gutter-sm cursor-pointer">
+        <span class="material-symbols-outlined text-[28px]" aria-hidden="true">arrow_back</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Voltar para o Remédio</span>
+      </button>
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      var viewAlarme = document.getElementById('view-alarme');
+      var viewConfirmado = document.getElementById('view-confirmado');
+      var viewAjuda = document.getElementById('view-ajuda');
+
+      var btnTomei = document.getElementById('btn-tomei');
+      var btnDesfazer = document.getElementById('btn-desfazer');
+      var btnOuvir = document.getElementById('btn-ouvir');
+      var labelOuvir = document.getElementById('label-ouvir');
+      var btnAjuda = document.getElementById('btn-ajuda');
+      var btnVoltar = document.getElementById('btn-voltar-alarme');
+
+      var soundStatus = document.getElementById('sound-status');
+
+      function playMelodicChime(notes) {
+        try {
+          var AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (!AudioCtx) return;
+          var ctx = new AudioCtx();
+          var now = ctx.currentTime;
+          notes.forEach(function (freq, idx) {
+            var osc = ctx.createOscillator();
+            var gain = ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(freq, now + idx * 0.22);
+            gain.gain.setValueAtTime(0.001, now + idx * 0.22);
+            gain.gain.exponentialRampToValueAtTime(0.18, now + idx * 0.22 + 0.04);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.22 + 0.45);
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.start(now + idx * 0.22);
+            osc.stop(now + idx * 0.22 + 0.48);
+          });
+        } catch (e) {}
+      }
+
+      function speakInstruction() {
+        labelOuvir.textContent = 'Tocando som e voz...';
+        soundStatus.textContent = 'Emitindo som melódico e voz';
+        playMelodicChime([523.25, 659.25, 783.99]);
+        if ('speechSynthesis' in window) {
+          try {
+            window.speechSynthesis.cancel();
+            var utterance = new SpeechSynthesisUtterance(
+              'Bom dia, Dona Helena. Está na hora de tomar 1 comprimido de Losartana após o café da manhã.'
+            );
+            utterance.lang = 'pt-BR';
+            utterance.rate = 0.85;
+            utterance.onend = function () {
+              labelOuvir.textContent = 'Ouvir Novamente';
+            };
+            setTimeout(function () {
+              window.speechSynthesis.speak(utterance);
+            }, 650);
+          } catch (e) {
+            setTimeout(function () {
+              labelOuvir.textContent = 'Ouvir Novamente';
+            }, 2500);
+          }
+        } else {
+          setTimeout(function () {
+            labelOuvir.textContent = 'Ouvir Novamente';
+          }, 2500);
+        }
+      }
+
+      function showView(target) {
+        viewAlarme.classList.add('hidden');
+        viewConfirmado.classList.add('hidden');
+        viewAjuda.classList.add('hidden');
+        target.classList.remove('hidden');
+      }
+
+      btnTomei.addEventListener('click', function () {
+        if ('speechSynthesis' in window) {
+          try { window.speechSynthesis.cancel(); } catch (e) {}
+        }
+        playMelodicChime([659.25, 880.0]);
+        showView(viewConfirmado);
+      });
+
+      btnDesfazer.addEventListener('click', function () {
+        showView(viewAlarme);
+      });
+
+      btnAjuda.addEventListener('click', function () {
+        if ('speechSynthesis' in window) {
+          try { window.speechSynthesis.cancel(); } catch (e) {}
+        }
+        showView(viewAjuda);
+      });
+
+      btnVoltar.addEventListener('click', function () {
+        showView(viewAlarme);
+      });
+
+      btnOuvir.addEventListener('click', function () {
+        speakInstruction();
+      });
+
+      window.addEventListener('load', function () {
+        playMelodicChime([523.25, 659.25, 783.99]);
+      });
+    })();
+  </script>
+
+
+</body></html>
